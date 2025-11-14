@@ -1,0 +1,27 @@
+Kanban:
+Kanban is an agile methodology that visually manages workflow, limits work-in-progress, and improves efficiency. 
+It works within the broader Agile philosophy by using a visual board to track tasks as cardsmoving through project stages (columns)
+Kanban is a visual system for managing work, emphasizing continuous flow and limiting work in progress (WIP).
+
+Key Components: 
+1. Board: visual representation of workflow
+2. Columns: represent stages of workflow (e.g., To-Do, In Progress, Done)
+3. Cards: represent work items (e.g., tasks, features)
+4. WIP Limits: constraints on # of cards in each column
+
+Kanban Principles: 
+1. Visualize Workflow: make work visible
+2. Limit WIP: focus on completing work
+3. Manage Flow: optimize workflow
+4. Make Policies Explicit: define workflow rules
+5. Improve Collaboratively: continuous improvement
+
+Benefits: 
+1. Improved Flow: faster delivery
+2. Increased Visibility: transparency
+3. Reduced WIP: focus on completion
+4. Flexibility: adapt to change
+EX:
+Backlog         Planned               Inprogress                      Developed                  Tested          Completed
+Userstory       Userstory             userstory                        TK     TK                 Userstory         userstory
+                  TK TK                                                                                tk            tk tk
