@@ -1,0 +1,23 @@
+1.Test-Driven Development (TDD): In TDD, tests are written before writing the actual code. 
+This approach involves three steps: writing a unit test, coding to pass the test, and then refactoring the code. 
+It verify that the code is always tested and improved in small, manageable steps.
+TDD is a software development process where you write automated tests before writing the actual code.
+
+TDD Principles:
+1. Write Tests First: tests drive development
+2. Keep Tests Simple: focus on one thing
+3. Refactor Mercilessly: continuously improve code
+
+Test Cycle:
+1. Write a Test: write a test for a specific piece of functionality
+2. Run Test (Fail): test fails because code doesn't exist
+3. Write Code: write minimal code to pass the test
+4. Run Test (Pass): test passes
+5. Refactor: improve code quality
+
+Benefits:
+1. Improved Code Quality: tests ensure code works as expected
+2. Faster Development: tests catch bugs early
+3. Reduced Debugging Time: tests identify issues quickly
+4. Better Design: tests drive code structure
+
